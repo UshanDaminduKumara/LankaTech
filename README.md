@@ -2,6 +2,10 @@
 
 A comprehensive educational management system featuring a public-facing website and a dynamic, Single Page Application (SPA) admin dashboard. Built with Object-Oriented PHP (OOP) and AJAX, the admin system allows administrators to manage courses, instructors, student applications, and system users seamlessly without page reloads.
 
+## 🎥 Demo Video
+
+[![Watch the video](https://youtu.be/dYr88uMk9Hw.jpg)](https://youtu.be/dYr88uMk9Hw)
+
 ## **🚀 Features**
 
 * **SPA Architecture:** Seamless navigation and CRUD operations in the dashboard using jQuery AJAX.  
